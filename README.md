@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 ## Assignments
 
@@ -19,3 +20,6 @@ Agent performs multi-step reasoning and planning.
 
 ## Author
 Anu Kumar
+=======
+# agentic-ai-lab
+>>>>>>> cb9fd5ee319d817423b24af40a059d325112848d
